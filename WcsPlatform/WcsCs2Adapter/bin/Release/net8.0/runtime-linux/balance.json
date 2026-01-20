@@ -1,0 +1,51 @@
+{
+  "xp": {
+    "kill": 10,
+    "assist": 5,
+    "round_win": 15,
+    "levelCurve": [100, 250, 450, 700, 1000, 1350, 1750, 2200, 2700, 3250]
+  },
+  "skills": {
+    "basic_xp": {
+      "name": "Experience Mastery",
+      "description": "Gain additional XP from kills",
+      "maxLevel": 5,
+      "xpBonus": [10, 15, 20, 30, 50],
+      "levelRequirement": [1, 5, 10, 15, 20]
+    },
+    "health_boost": {
+      "name": "Vitality",
+      "description": "Increases maximum health",
+      "maxLevel": 4,
+      "healthBonus": [10, 20, 35, 50],
+      "levelRequirement": [3, 8, 15, 25]
+    },
+    "speed_boost": {
+      "name": "Agility",
+      "description": "Increases movement speed",
+      "maxLevel": 3,
+      "speedMultiplier": [1.1, 1.2, 1.35],
+      "levelRequirement": [5, 12, 20]
+    }
+  },
+  "races": {
+    "apprentice": {
+      "name": "Apprentice",
+      "description": "A balanced starter race focused on learning",
+      "skills": ["basic_xp"],
+      "unlockLevel": 1
+    },
+    "warrior": {
+      "name": "Human Warrior",
+      "description": "Tank-focused race with health and damage bonuses",
+      "skills": ["health_boost", "basic_xp"],
+      "unlockLevel": 10
+    },
+    "assassin": {
+      "name": "Shadow Assassin",
+      "description": "Speed and stealth focused race",
+      "skills": ["speed_boost", "basic_xp"],
+      "unlockLevel": 15
+    }
+  }
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>WcsGenesis</id>
+    <version>1.0.0</version>
+    <title>War3ft Complete RPG Platform</title>
+    <authors>War3ft Team</authors>
+    <owners>War3ft Team</owners>
+    <projectUrl>https://github.com/war3ft/wcs-platform</projectUrl>
+    <description>A complete RPG platform for Counter-Strike 2 featuring races, skills, progression, guilds, economy, and live operations.</description>
+    <releaseNotes>
+- Complete RPG system with 8 races and 40+ skills
+- Persistent progression and character advancement
+- Guilds and party systems
+- Economy with credits, VIP, and daily bonuses
+- Advanced combat pipeline with damage modifiers
+- Live operations for real-time server management
+- Cross-server leaderboards and player transfer
+- Analytics and performance monitoring
+- Hot-reload content system
+- Production-ready security and logging
+    </releaseNotes>
+    <tags>wcs warcraft war3 cs2 csgo counterstrike rpg skills races guilds economy</tags>
+    <dependencies>
+      <dependency id="CounterStrikeSharp.API" version="1.0.356" />
+      <dependency id="Microsoft.Data.Sqlite" version="8.0.11" />
+      <dependency id="Microsoft.Extensions.Logging" version="8.0.1" />
+      <dependency id="Microsoft.Extensions.Configuration.Json" version="8.0.0" />
+      <dependency id="Newtonsoft.Json" version="13.0.3" />
+      <dependency id="Serilog" version="4.0.0" />
+      <dependency id="Serilog.Sinks.Console" version="5.0.1" />
+      <dependency id="Serilog.Sinks.File" version="5.0.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <!-- Core plugin files -->
+    <file src="bin/Release/net8.0/WcsCs2Adapter.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/WcsCs2Adapter.pdb" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/WcsEngine.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/WcsEngine.pdb" target="lib/net8.0" />
+
+    <!-- Dependencies -->
+    <file src="bin/Release/net8.0/Microsoft.Data.Sqlite.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Configuration.Binder.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Configuration.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Configuration.Json.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Logging.Abstractions.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Logging.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Options.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Microsoft.Extensions.Primitives.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Newtonsoft.Json.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Serilog.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Serilog.Sinks.Console.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/Serilog.Sinks.File.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/SQLitePCLRaw.core.dll" target="lib/net8.0" />
+    <file src="bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll" target="lib/net8.0" />
+
+    <!-- Runtime-specific files for Linux -->
+    <file src="bin/Release/net8.0/runtimes/linux-x64/**/*.dll" target="runtimes/linux-x64" />
+    <file src="bin/Release/net8.0/runtimes/linux-x64/**/*.so" target="runtimes/linux-x64" />
+
+    <!-- Runtime-specific files for Windows -->
+    <file src="bin/Release/net8.0/runtimes/win-x64/**/*.dll" target="runtimes/win-x64" />
+    <file src="bin/Release/net8.0/runtimes/win-x64/**/*.exe" target="runtimes/win-x64" />
+
+    <!-- Content files -->
+    <file src="bin/Release/net8.0/balance.json" target="content" />
+    <file src="bin/Release/net8.0/server_config.json" target="content" />
+    <file src="bin/Release/net8.0/live_ops.json" target="content" />
+    <file src="bin/Release/net8.0/content/**/*.*" target="content" />
+
+    <!-- README and documentation -->
+    <file src="README.md" target="" />
+    <file src="README_DEPLOYMENT.md" target="" />
+  </files>
+</package>

@@ -1,0 +1,5 @@
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Release\net10.0\WcsEngine.csproj.AssemblyReference.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Release\net10.0\WcsEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Release\net10.0\WcsEngine.AssemblyInfoInputs.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Release\net10.0\WcsEngine.AssemblyInfo.cs
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Release\net10.0\WcsEngine.csproj.CoreCompileInputs.cache

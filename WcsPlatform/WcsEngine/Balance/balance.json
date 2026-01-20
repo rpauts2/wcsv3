@@ -1,0 +1,78 @@
+{
+  "xp": {
+    "kill": 10,
+    "assist": 5,
+    "round_win": 15,
+    "levelCurve": [100, 250, 450, 700, 1000, 1350, 1750, 2200, 2700, 3250]
+  },
+  "skills": {
+    "basic_xp": {
+      "name": "Experience Mastery",
+      "description": "Gain additional XP from kills",
+      "maxLevel": 5,
+      "xpBonus": [10, 15, 20, 30, 50],
+      "levelRequirement": [1, 5, 10, 15, 20]
+    },
+    "phase_shift": {
+      "name": "Phase Shift",
+      "description": "Dash forward through enemies",
+      "maxLevel": 5,
+      "cooldown": [20, 18, 16, 14, 12],
+      "distance": [300, 350, 400, 450, 500],
+      "energyCost": [100, 90, 80, 70, 60],
+      "damage": [0, 25, 50, 75, 100],
+      "levelRequirement": [5, 10, 15, 20, 25]
+    }
+  },
+  "races": {
+    "apprentice": {
+      "name": "Apprentice",
+      "description": "A balanced starter race focused on learning",
+      "skills": ["basic_xp"],
+      "unlockLevel": 1
+    },
+    "void_runner": {
+      "name": "Void Runner",
+      "description": "Agile warrior with phase abilities",
+      "skills": ["phase_shift", "basic_xp"],
+      "unlockLevel": 5
+    }
+  },
+  "combat": {
+    "damage_modifiers": {
+      "headshot_multiplier": 2.0,
+      "backstab_multiplier": 1.5,
+      "critical_chance": 0.05,
+      "critical_multiplier": 1.5
+    }
+  },
+  "ui": {
+    "hud": {
+      "enabled": true,
+      "show_xp_bar": true,
+      "show_energy_bar": true,
+      "show_skill_cooldowns": true,
+      "show_race_icon": true,
+      "show_combat_text": true
+    },
+    "colors": {
+      "xp_bar": "#00FF00",
+      "energy_bar": "#0099FF",
+      "health_bar": "#FF0000"
+    }
+  },
+  "economy": {
+    "credits": {
+      "kill_reward": 10,
+      "assist_reward": 5,
+      "round_win_bonus": 25,
+      "level_up_bonus": 50,
+      "daily_bonus": 100
+    }
+  },
+  "security": {
+    "max_xp_per_kill": 100,
+    "max_xp_per_hour": 5000,
+    "max_skillups_per_hour": 10
+  }
+}

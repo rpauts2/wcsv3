@@ -1,0 +1,11 @@
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\bin\Debug\net8.0\WcsEngine.deps.json
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\bin\Debug\net8.0\WcsEngine.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\bin\Debug\net8.0\WcsEngine.pdb
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\WcsEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\WcsEngine.AssemblyInfoInputs.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\WcsEngine.AssemblyInfo.cs
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\WcsEngine.csproj.CoreCompileInputs.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\WcsEngine.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\refint\WcsEngine.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\WcsEngine.pdb
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsEngine\obj\Debug\net8.0\ref\WcsEngine.dll

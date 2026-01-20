@@ -1,0 +1,33 @@
+{
+  "id": "void_runner",
+  "name": "Void Runner",
+  "description": "Agile warrior with void-enhanced abilities and superior mobility",
+  "unlockLevel": 5,
+  "skills": [
+    "phase_shift",
+    "basic_xp"
+  ],
+  "bonuses": {
+    "speed": 1.15,
+    "damage": 1.1,
+    "cooldown_reduction": 0.9
+  },
+  "resistances": {
+    "magic": 0.15,
+    "void": 0.25
+  },
+  "startingStats": {
+    "health": 110,
+    "speed": 1.1
+  },
+  "lore": "Born from the void between dimensions, Void Runners harness chaotic energy to outmaneuver their enemies. Their ability to phase through reality itself makes them masters of hit-and-run tactics.",
+  "icon": "void_runner_icon",
+  "rarity": "Rare",
+  "tags": [
+    "agile",
+    "void",
+    "mobility",
+    "phase"
+  ],
+  "enabled": true
+}

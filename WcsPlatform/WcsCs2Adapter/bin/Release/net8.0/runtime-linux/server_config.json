@@ -1,0 +1,138 @@
+{
+  "ServerId": "wcs-server-001",
+  "ServerName": "War3ft Complete RPG Server",
+  "Region": "North America",
+  "MaxPlayers": 64,
+  "GameMode": "WCS RPG FPS",
+  "Version": "2.0.0",
+  "Tags": [
+    "wcs",
+    "rpg",
+    "fps",
+    "war3ft",
+    "skills",
+    "races",
+    "guilds",
+    "economy",
+    "seasonal"
+  ],
+  "IsPublic": true,
+  "MasterServerUrl": "https://api.wcs-platform.com",
+  "Network": {
+    "EnableGlobalProgress": true,
+    "EnablePlayerTransfer": true,
+    "EnableGlobalLeaderboards": true,
+    "EnableSeasonalEvents": true,
+    "HeartbeatInterval": 60,
+    "TransferTimeout": 30,
+    "EnableCrossServerChat": true,
+    "EnableServerDiscovery": true
+  },
+  "Features": {
+    "EnablePersistence": true,
+    "EnableCombatSystem": true,
+    "EnableUISystem": true,
+    "EnableContentManagement": true,
+    "EnableCommunity": true,
+    "EnableEconomy": true,
+    "EnableLiveOps": true,
+    "EnableAnalytics": true,
+    "EnableSecurity": true,
+    "EnableDevelopmentMode": false
+  },
+  "Security": {
+    "EnableAntiExploit": true,
+    "RateLimitCommands": true,
+    "ValidateXPTransactions": true,
+    "ValidateDamage": true,
+    "LogSecurityEvents": true,
+    "MaxViolationsPerHour": 10,
+    "EnablePacketSigning": true,
+    "AdminSteamIds": [
+      "76561198000000000"
+    ]
+  },
+  "Performance": {
+    "DatabaseOptimizeInterval": 3600,
+    "BackupInterval": 86400,
+    "CleanupInactivePlayersAfterDays": 90,
+    "MaxConcurrentSaves": 10,
+    "MemoryLimitMB": 1024,
+    "EnableCaching": true
+  },
+  "UI": {
+    "EnableHUD": true,
+    "HUDUpdateInterval": 0.1,
+    "ShowXPBar": true,
+    "ShowEnergyBar": true,
+    "ShowSkillCooldowns": true,
+    "ShowRaceIcon": true,
+    "ShowCombatText": true,
+    "EnableNotifications": true,
+    "FadeTime": 3.0
+  },
+  "Economy": {
+    "EnableCredits": true,
+    "EnablePremiumTokens": true,
+    "EnableDailyBonuses": true,
+    "DailyBonusBase": 100,
+    "VipXpMultiplierMax": 2.0,
+    "SeasonalRewardsEnabled": true,
+    "CreditsPerKill": 10,
+    "CreditsPerAssist": 5,
+    "CreditsPerWin": 25
+  },
+  "Community": {
+    "EnableGuilds": true,
+    "EnableParties": true,
+    "MaxGuildMembers": 50,
+    "MaxPartyMembers": 5,
+    "EnableGuildXPBonus": true,
+    "GuildXPBonus": 0.1,
+    "EnablePartyXPBonus": true,
+    "PartyXPBonusBase": 0.1,
+    "PartyXPBonusPerMember": 0.05
+  },
+  "LiveOps": {
+    "EnableLiveConfigReload": true,
+    "EnableEmergencyFixes": true,
+    "EnableScheduledEvents": true,
+    "ConfigReloadInterval": 30,
+    "MaintenanceMessage": "Server is under maintenance. Please try again later."
+  },
+  "Content": {
+    "AutoReloadContent": true,
+    "ValidateContentOnLoad": true,
+    "CreateExampleContent": true,
+    "ContentDirectory": "content",
+    "VersionCheckInterval": 300,
+    "EnableHotReload": true
+  },
+  "Seasonal": {
+    "EnableSeasons": true,
+    "SeasonDurationDays": 90,
+    "AutoStartNextSeason": true,
+    "SeasonalRewardsEnabled": true,
+    "CurrentSeason": 1,
+    "SeasonalXPEnabled": true
+  },
+  "Analytics": {
+    "Enabled": true,
+    "CollectPlayerStats": true,
+    "CollectCombatStats": true,
+    "CollectEconomicStats": true,
+    "CollectSocialStats": true,
+    "FlushIntervalSeconds": 30,
+    "MaxEventsPerFlush": 1000,
+    "StoreRawEvents": true,
+    "StoreAggregations": true
+  },
+  "Development": {
+    "Mode": "Production",
+    "EnableDebugCommands": false,
+    "LogAllEvents": false,
+    "BypassSecurity": false,
+    "AutoRunTests": false,
+    "VerboseLogging": false
+  }
+}

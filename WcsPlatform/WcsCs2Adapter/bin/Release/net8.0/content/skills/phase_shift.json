@@ -1,0 +1,107 @@
+{
+  "id": "phase_shift",
+  "name": "Phase Shift",
+  "description": "Instantly dash forward, phasing through enemies and dealing damage on impact",
+  "type": "Active",
+  "maxLevel": 5,
+  "requirements": {
+    "minPlayerLevel": 5,
+    "requiredRaces": ["void_runner"],
+    "prerequisites": ["basic_xp"]
+  },
+  "levels": [
+    {
+      "level": 1,
+      "damage": 50,
+      "range": 400,
+      "cooldown": 20.0,
+      "manaCost": 60,
+      "description": "Short-range phase dash"
+    },
+    {
+      "level": 2,
+      "damage": 75,
+      "range": 450,
+      "cooldown": 18.0,
+      "manaCost": 65,
+      "description": "Extended range and damage"
+    },
+    {
+      "level": 3,
+      "damage": 100,
+      "range": 500,
+      "cooldown": 16.0,
+      "manaCost": 70,
+      "description": "Stronger impact damage"
+    },
+    {
+      "level": 4,
+      "damage": 125,
+      "range": 550,
+      "cooldown": 14.0,
+      "manaCost": 75,
+      "description": "Faster cooldown, more range"
+    },
+    {
+      "level": 5,
+      "damage": 150,
+      "range": 600,
+      "cooldown": 12.0,
+      "manaCost": 80,
+      "description": "Maximum power phase shift"
+    }
+  ],
+  "effects": [
+    {
+      "type": "teleport",
+      "target": "self",
+      "duration": 0.0,
+      "value": 1.0
+    },
+    {
+      "type": "damage",
+      "target": "enemy",
+      "duration": 0.0,
+      "value": 0.0,
+      "conditions": ["collision"]
+    },
+    {
+      "type": "stun",
+      "target": "enemy",
+      "duration": 0.5,
+      "value": 0.5,
+      "conditions": ["collision", "level_4+"]
+    }
+  ],
+  "cooldownGroup": "mobility",
+  "icon": "phase_shift_icon",
+  "soundEffects": {
+    "cast": "phase_shift_cast.wav",
+    "hit": "phase_shift_impact.wav",
+    "cooldownReady": "phase_shift_ready.wav"
+  },
+  "visualEffects": [
+    {
+      "type": "particle",
+      "name": "void_trail",
+      "attachment": "body",
+      "duration": 1.0,
+      "scale": 1.0
+    },
+    {
+      "type": "screen_effect",
+      "name": "phase_flash",
+      "duration": 0.2,
+      "intensity": 0.8
+    }
+  ],
+  "tags": [
+    "mobility",
+    "damage",
+    "teleport",
+    "active"
+  ],
+  "enabled": true,
+  "version": "1.0",
+  "balanceNotes": "Phase Shift provides burst mobility and damage potential, requiring careful positioning and resource management"
+}

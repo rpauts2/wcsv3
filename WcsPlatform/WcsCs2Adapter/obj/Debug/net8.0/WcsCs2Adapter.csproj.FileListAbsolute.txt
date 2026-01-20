@@ -1,0 +1,15 @@
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\bin\Debug\net8.0\WcsCs2Adapter.deps.json
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\bin\Debug\net8.0\WcsCs2Adapter.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\bin\Debug\net8.0\WcsCs2Adapter.pdb
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\bin\Debug\net8.0\WcsEngine.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\bin\Debug\net8.0\WcsEngine.pdb
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.csproj.AssemblyReference.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.AssemblyInfoInputs.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.AssemblyInfo.cs
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.csproj.CoreCompileInputs.cache
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Ad.F70EC89A.Up2Date
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\refint\WcsCs2Adapter.dll
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\WcsCs2Adapter.pdb
+C:\Users\rpaut\Desktop\wcsv3\WcsPlatform\WcsCs2Adapter\obj\Debug\net8.0\ref\WcsCs2Adapter.dll

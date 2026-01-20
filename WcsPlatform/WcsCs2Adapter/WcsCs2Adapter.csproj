@@ -1,0 +1,111 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputPath>bin\Release\net8.0\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateRuntimeConfigurationFiles>true</GenerateRuntimeConfigurationFiles>
+    <AssemblyName>WcsGenesis</AssemblyName>
+    <RootNamespace>WcsGenesis</RootNamespace>
+    <PackageId>WcsGenesis</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>War3ft Team</Authors>
+    <Company>War3ft</Company>
+    <Product>War3ft Complete RPG Platform</Product>
+    <Description>A complete RPG platform for Counter-Strike 2 featuring races, skills, progression, guilds, economy, and live operations.</Description>
+    <Copyright>Copyright © War3ft 2024</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/war3ft/wcs-platform</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/war3ft/wcs-platform</RepositoryUrl>
+    <PackageTags>wcs warcraft cs2 rpg skills races guilds economy</PackageTags>
+    <PackageReleaseNotes>
+Complete RPG platform with:
+- 8 races with unique abilities
+- 40+ skills with deep progression
+- Persistent character progression
+- Guild and party systems
+- Economy with credits and VIP
+- Advanced combat pipeline
+- Live operations management
+- Cross-server compatibility
+- Analytics and performance monitoring
+- Hot-reload content system
+- Production-ready security and logging
+    </PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WcsEngine\WcsEngine.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.356" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="8.0.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Serilog" Version="4.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="5.0.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+    <PackageReference Include="Dapper" Version="2.1.35" />
+    <PackageReference Include="Scrutor" Version="4.2.2" />
+  </ItemGroup>
+
+  <!-- Content files -->
+  <ItemGroup>
+    <Content Include="balance.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="server_config.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="live_ops.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="content\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <!-- NuGet package generation -->
+  <Target Name="GeneratePackage" AfterTargets="Build" Condition="'$(Configuration)'=='Release'">
+    <Exec Command="dotnet pack --no-build --output &quot;$(ProjectDir)Release&quot;" />
+  </Target>
+
+  <!-- Runtime deployment structure like the example plugin -->
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Message Text="Creating runtime deployment structure like example plugin..." />
+
+    <!-- Create the runtime structure that matches the example -->
+    <MakeDir Directories="$(TargetDir)" />
+
+    <!-- Copy core assemblies -->
+    <ItemGroup>
+      <PluginFiles Include="$(TargetDir)WcsGenesis.dll" />
+      <PluginFiles Include="$(TargetDir)WcsGenesis.pdb" />
+      <PluginFiles Include="$(TargetDir)WcsEngine.dll" />
+      <PluginFiles Include="$(TargetDir)WcsEngine.pdb" />
+      <PluginFiles Include="$(TargetDir)*.json" />
+    </ItemGroup>
+
+    <!-- Dependencies from the example plugin structure -->
+    <ItemGroup>
+      <Deps Include="$(TargetDir)CounterStrikeSharp.API.dll" />
+      <Deps Include="$(TargetDir)Dapper.dll" />
+      <Deps Include="$(TargetDir)Microsoft.Data.Sqlite.dll" />
+      <Deps Include="$(TargetDir)Microsoft.Extensions.*.dll" />
+      <Deps Include="$(TargetDir)Newtonsoft.Json.dll" />
+      <Deps Include="$(TargetDir)Serilog*.dll" />
+      <Deps Include="$(TargetDir)Scrutor.dll" />
+      <Deps Include="$(TargetDir)SQLitePCLRaw*.dll" />
+    </ItemGroup>
+
+    <Message Text="War3ft Complete RPG Platform v1.0.0 ready for deployment!" />
+    <Message Text="Plugin file: WcsGenesis.dll" />
+    <Message Text="All dependencies included in output directory." />
+    <Message Text="Ready to be copied to CS2 plugins folder." />
+  </Target>
+
+</Project>

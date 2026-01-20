@@ -1,0 +1,295 @@
+{
+  "globalModifiers": {
+    "xpMultiplier": 1.0,
+    "damageMultiplier": 1.0,
+    "cooldownMultiplier": 1.0,
+    "energyRegenMultiplier": 1.0,
+    "skillPointMultiplier": 1.0,
+    "creditMultiplier": 1.0,
+    "vipXpMultiplier": 1.0,
+    "guildXpMultiplier": 1.0
+  },
+  "events": {
+    "double_xp_weekend": {
+      "name": "Double XP Weekend",
+      "description": "All players gain double XP from all sources",
+      "enabled": false,
+      "startTime": "18:00",
+      "endTime": "23:59",
+      "daysOfWeek": [5, 6, 0],
+      "modifiers": {
+        "xpMultiplier": 2.0
+      },
+      "rewards": {
+        "bonus_credits": 100
+      },
+      "announcement": "🎉 Double XP Weekend is active!"
+    },
+    "blood_night": {
+      "name": "Blood Night",
+      "description": "Increased damage and reduced cooldowns for intense gameplay",
+      "enabled": false,
+      "startTime": "20:00",
+      "endTime": "23:00",
+      "daysOfWeek": [5],
+      "modifiers": {
+        "damageMultiplier": 1.5,
+        "cooldownMultiplier": 0.7
+      },
+      "rewards": {
+        "bonus_credits": 50,
+        "title": "Blood Warrior"
+      },
+      "announcement": "🩸 Blood Night! Enhanced damage and faster skills!"
+    },
+    "skill_rush": {
+      "name": "Skill Rush Hour",
+      "description": "Faster energy regeneration and reduced skill cooldowns",
+      "enabled": false,
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "daysOfWeek": [1, 2, 3, 4],
+      "modifiers": {
+        "cooldownMultiplier": 0.5,
+        "energyRegenMultiplier": 2.0
+      },
+      "rewards": {
+        "skill_boost": 0.1
+      },
+      "announcement": "⚡ Skill Rush! Abilities recharge faster!"
+    },
+    "guild_warfare": {
+      "name": "Guild Warfare Weekend",
+      "description": "Guild bonuses increased, team competition enabled",
+      "enabled": false,
+      "startTime": "16:00",
+      "endTime": "23:59",
+      "daysOfWeek": [6, 0],
+      "modifiers": {
+        "guildXpMultiplier": 1.5,
+        "xpMultiplier": 1.2
+      },
+      "rewards": {
+        "guild_xp_bonus": 1000,
+        "guild_title": "Warriors of the Week"
+      },
+      "announcement": "⚔️ Guild Warfare Weekend! Battle for supremacy!"
+    },
+    "new_player_boost": {
+      "name": "Welcome Boost",
+      "description": "New players get extra XP for their first few levels",
+      "enabled": true,
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "daysOfWeek": null,
+      "conditions": {
+        "maxPlayerLevel": 5
+      },
+      "modifiers": {
+        "xpMultiplier": 1.5
+      },
+      "announcement": "🌟 New Player Boost active!"
+    }
+  },
+  "emergencyFixes": {
+    "disable_phase_shift": {
+      "name": "Disable Phase Shift",
+      "description": "Temporarily disables Phase Shift ability due to reported issues",
+      "enabled": false,
+      "fixType": "disable_skill",
+      "parameters": {
+        "skill_id": "phase_shift"
+      },
+      "duration": "02:00:00"
+    },
+    "xp_rate_fix": {
+      "name": "XP Rate Adjustment",
+      "description": "Reduces XP gain temporarily to balance economy",
+      "enabled": false,
+      "fixType": "modify_balance",
+      "parameters": {
+        "property": "xp",
+        "operation": "multiply",
+        "value": 0.8
+      },
+      "duration": "01:00:00"
+    },
+    "server_performance_boost": {
+      "name": "Performance Mode",
+      "description": "Enables performance optimizations",
+      "enabled": false,
+      "fixType": "performance_boost",
+      "parameters": {
+        "disable_animations": true,
+        "reduce_particles": true,
+        "limit_hud_updates": true
+      },
+      "duration": "00:30:00"
+    }
+  },
+  "scheduledTasks": {
+    "daily_reset": {
+      "name": "Daily Player Reset",
+      "description": "Resets daily bonuses and some temporary stats",
+      "enabled": true,
+      "schedule": "0 0 * * *",
+      "action": "daily_player_reset"
+    },
+    "weekly_maintenance": {
+      "name": "Weekly Maintenance",
+      "description": "Light server maintenance and cleanup",
+      "enabled": true,
+      "schedule": "0 3 * * 1",
+      "action": "server_maintenance"
+    },
+    "season_end_check": {
+      "name": "Season End Check",
+      "description": "Checks if current season should end and starts new one",
+      "enabled": true,
+      "schedule": "0 */6 * * *",
+      "action": "season_transition"
+    },
+    "backup_database": {
+      "name": "Database Backup",
+      "description": "Creates database backup",
+      "enabled": true,
+      "schedule": "0 4 * * *",
+      "action": "database_backup"
+    }
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Server is under maintenance. Please try again later.",
+    "estimatedDuration": "30 minutes",
+    "allowAdmins": true
+  },
+  "featureFlags": {
+    "new_races_enabled": true,
+    "guild_system_enabled": true,
+    "party_system_enabled": true,
+    "economy_enabled": true,
+    "seasonal_content_enabled": true,
+    "cross_server_enabled": false,
+    "beta_features_enabled": false,
+    "debug_mode_enabled": false
+  },
+  "balanceTweaks": {
+    "xp_balance": {
+      "enabled": false,
+      "description": "Fine-tune XP rates for better progression",
+      "changes": {
+        "xp.kill": 12,
+        "xp.assist": 6,
+        "xp.round_win": 20
+      }
+    },
+    "damage_balance": {
+      "enabled": false,
+      "description": "Adjust damage values for weapon balance",
+      "changes": {
+        "damage.bullet_headshot": 2.2,
+        "damage.skill_modifier": 1.1
+      }
+    },
+    "cooldown_balance": {
+      "enabled": false,
+      "description": "Adjust skill cooldowns",
+      "changes": {
+        "cooldown.phase_shift": 18.0,
+        "cooldown.global_modifier": 0.9
+      }
+    }
+  },
+  "notifications": {
+    "event_start": {
+      "enabled": true,
+      "message": "🎉 {event_name} has started! {event_description}",
+      "color": "#00FF00",
+      "duration": 5.0
+    },
+    "event_end": {
+      "enabled": true,
+      "message": "⏰ {event_name} has ended. Thanks for participating!",
+      "color": "#FFFF00",
+      "duration": 3.0
+    },
+    "maintenance_warning": {
+      "enabled": true,
+      "message": "⚠️ Server maintenance in {time_remaining} minutes",
+      "color": "#FF9900",
+      "duration": 10.0
+    },
+    "emergency_fix": {
+      "enabled": true,
+      "message": "🔧 Emergency fix applied: {fix_name}",
+      "color": "#FF0000",
+      "duration": 7.0
+    },
+    "season_change": {
+      "enabled": true,
+      "message": "🌟 Season {season_number} has begun! New rewards await!",
+      "color": "#0099FF",
+      "duration": 8.0
+    }
+  },
+  "realTimeStats": {
+    "enabled": true,
+    "updateInterval": 30,
+    "stats": {
+      "online_players": true,
+      "active_events": true,
+      "server_performance": true,
+      "player_activity": true,
+      "economic_health": true
+    },
+    "alerts": {
+      "high_player_count": {
+        "enabled": true,
+        "threshold": 50,
+        "message": "🎉 Server population at {count} players!"
+      },
+      "performance_warning": {
+        "enabled": true,
+        "threshold": 80,
+        "message": "⚠️ High server load detected"
+      },
+      "economic_imbalance": {
+        "enabled": true,
+        "threshold": 2.0,
+        "message": "💰 Economic imbalance detected"
+      }
+    }
+  },
+  "adminTools": {
+    "quickCommands": {
+      "xp_boost": {
+        "command": "xp 2.0",
+        "description": "Double XP for all players",
+        "duration": "02:00:00"
+      },
+      "damage_boost": {
+        "command": "damage 1.5",
+        "description": "Increase damage by 50%",
+        "duration": "01:00:00"
+      },
+      "maintenance_start": {
+        "command": "maintenance on Server update in progress",
+        "description": "Start maintenance mode"
+      },
+      "maintenance_end": {
+        "command": "maintenance off",
+        "description": "End maintenance mode"
+      },
+      "reload_config": {
+        "command": "reload",
+        "description": "Reload LiveOps configuration"
+      }
+    },
+    "monitoring": {
+      "realTimeMetrics": true,
+      "alertSystem": true,
+      "performanceTracking": true,
+      "playerMonitoring": true
+    }
+  }
+}
